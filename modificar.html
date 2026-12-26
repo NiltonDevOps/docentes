@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/estilos.css">
+  <title>Actualizar docente</title>
+</head>
+
+<body>
+  <h1>Actualizar datos del Docente</h1>
+  <hr>
+  <form name="form4" action="actualizar.php" method="post">
+    <label>DNI (del docente a modificar):</label><input type="text" name="txtdni" maxlength="8" required>
+    <label>Nombres:</label><input type="text" name="txtnombres" required>
+    <label>Apellidos:</label><input type="text" name="txtapellidos" required>
+    <label>Especialidad:</label><input type="text" name="txtespecialidad" required>
+    <label>Sueldo:</label><input type="number" step="0.01" name="txtsueldo" required>
+    <label>Año de ingreso:</label><input type="number" name="txtanio" required>
+    <label>Foto:</label><input type="text" name="txtfoto">
+    <input type="submit" id="enviar" value="Enviar Datos">
+  </form>
+  <div class="links"><a href="consulta.html">Regresar a Consultas</a> <a href="menu.html">Menú</a></div>
+</body>
+
+</html>

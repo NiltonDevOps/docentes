@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/estilos.css">
+<title>Eliminar docente</title>
+</head>
+<body>
+  <h1>Ingresar el DNI del Docente</h1>
+  <hr>
+  <form name="form3" action="eliminar.php" method="post" onsubmit="return confirm('¿Seguro que deseas eliminar este docente?');">
+    <label>DNI:</label><input type="text" name="txtdni" maxlength="8" required>
+    <input type="submit" name="bt1" value="Eliminar">
+  </form>
+  <div class="links"><a href="menu.html">Volver al menú</a></div>
+</body>
+</html>
